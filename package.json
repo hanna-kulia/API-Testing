@@ -1,0 +1,27 @@
+{
+  "name": "api-testing",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "node --experimental-vm-modules node_modules/jest/bin/jest.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/hanna-kulia/API-Testing.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/hanna-kulia/API-Testing/issues"
+  },
+  "homepage": "https://github.com/hanna-kulia/API-Testing#readme",
+  "dependencies": {
+    "axios": "^1.19.0"
+  },
+  "devDependencies": {
+    "jest": "^30.4.2"
+  }
+}
